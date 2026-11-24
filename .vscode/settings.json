@@ -1,0 +1,13 @@
+{
+  "rest-client.environmentVariables": {
+    "$shared": {
+      "token": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTUwOTkyMzUsImp0aSI6IlVKczl2bDZ2UiIsInVzZXJfaWQiOiIwMWExYWJjMy04YTQ2LTcyYzMtOWQ0Yy1kNzUxYmU1ZDQ4MjEifQ.0c7Ve-cal_dJ0hMAsDPyfVWd2rtO-fp76coR9PtnHgs"
+    },
+    "development": {
+      "host": "http://localhost:3000"
+    },
+    "production": {
+      "host": "https://api.domain.com"
+    }
+  }
+}

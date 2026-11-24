@@ -1,0 +1,5 @@
+ALTER TABLE "todos" DROP CONSTRAINT IF EXISTS "fk_todos_user";
+
+DROP INDEX IF EXISTS "user_id_idx";
+
+ALTER TABLE "todos" DROP COLUMN IF EXISTS "user_id";

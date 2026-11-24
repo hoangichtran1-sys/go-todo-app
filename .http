@@ -1,0 +1,73 @@
+@host = http://localhost:4000
+
+#### Health Check
+GET {{host}}/api/health
+Content-Type: application/json
+
+#### Auth
+### 1. Register
+POST {{host}}/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "tranhoang",
+  "email": "tranichhoang2001@gmail.com",
+  "password": "12345678"
+}
+
+### 2. Login
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "hoangtran@gmail.com",
+  "password": "123456abc"
+}
+
+### 3. Login with guest
+POST {{host}}/api/auth/login-with-guest
+Content-Type: application/json
+
+### 4. Logout
+POST {{host}}/api/auth/logout
+Content-Type: application/json
+Authorization: {{token}}
+
+### 5. Get current user
+GET {{host}}/api/auth/current
+Content-Type: application/json
+Authorization: {{token}}
+
+#### Todo
+### 1. Create todo
+POST {{host}}/api/todo
+Content-Type: application/json
+Authorization: {{token}}
+
+{
+  "title": "Change1"
+}
+
+### 2. Get all todos
+GET {{host}}/api/todo
+Content-Type: application/json
+Authorization: {{token}}
+
+### 3. Get todo
+GET {{host}}/api/todo/01a1ecbf-6137-70df-885d-124ea41d1586
+Content-Type: application/json
+Authorization: {{token}}
+
+### 4. update todo
+PUT {{host}}/api/todo/01a1ef2b-9324-7616-a79f-e3ee660f8fb5
+Content-Type: application/json
+Authorization: {{token}}
+
+{
+  "description":"Tt11",
+  "completed": true
+}
+
+### 5. delete todo
+DELETE  {{host}}/api/todo/01a1ecbf-0913-788d-bb35-c38db8189af1
+Authorization: {{token}}
