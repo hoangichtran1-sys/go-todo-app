@@ -17,7 +17,6 @@ var (
 	mu  sync.Mutex
 	clients = make(map[string]*client)
 )
-
 func RateLimiter() gin.HandlerFunc {
 	return func (c *gin.Context) {
 		ip := c.ClientIP()
